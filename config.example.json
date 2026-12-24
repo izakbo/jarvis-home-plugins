@@ -1,0 +1,6 @@
+{
+  "ha_url": "http://homeassistant.local:8123",
+  "language": "en",
+  "tv": "media_player.living_room_tv",
+  "mac": { "host": "my-mac.local", "user": "mac-user-name", "key": "~/.ssh/jarvis_mac" }
+}
