@@ -1,0 +1,5 @@
+# never publish your own settings or token
+config.json
+token.txt
+__pycache__/
+*.pyc
